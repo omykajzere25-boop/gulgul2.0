@@ -1,0 +1,6 @@
+{
+  "name": "INFORMATIKA — Цифрлық білім платформасы",
+  "description": "Информатика пәні бойынша интерактивті цифрлық білім платформасы: теория, виртуалды зертханалар, тапсырмалар және өзін-өзі тексеру.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
